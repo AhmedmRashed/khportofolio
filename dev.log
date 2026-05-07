@@ -1,0 +1,12 @@
+
+> khalifa-performance-next@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (1394 modules)
+ GET / 200 in 4657ms
